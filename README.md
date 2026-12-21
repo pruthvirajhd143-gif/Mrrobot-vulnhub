@@ -29,5 +29,5 @@ solving mrrobot challenge finding three flags
 ### 📊 GitHub Stats
 <div align="center">
   <img height="150" src="https://github-readme-stats.vercel.app/api?username=pruthvirajhd143-gif&show_icons=true&theme=dracula"/>
-  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=&layout=pruthvirajhd143-gif&theme=dracula"/>
+  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pruthvirajhd143-gif&&layout=theme=dracula"/>
 </div>
